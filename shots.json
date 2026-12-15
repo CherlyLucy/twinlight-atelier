@@ -1,5 +1,14 @@
 [
-  { "name": "1-play.jpg", "query": "" },
-  { "name": "2-play.jpg", "query": "" },
-  { "name": "3-play.jpg", "query": "" }
+  {
+    "name": "1-play.jpg",
+    "query": "?scene=0&seed=4242&found=2"
+  },
+  {
+    "name": "2-play.jpg",
+    "query": "?scene=1&seed=31337&found=3"
+  },
+  {
+    "name": "3-play.jpg",
+    "query": "?scene=2&seed=777&found=3&hint=1"
+  }
 ]
