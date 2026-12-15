@@ -1,8 +1,10 @@
 # Twinlight Atelier — Spot the Difference
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-ffb84d)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
-[![AI Agents](https://img.shields.io/badge/AI-agents-5ee0c0)](https://make.fun)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![make.fun · best-spot-the-difference-game-20261215-0400](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/CherlyLucy/twinlight-atelier/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/CherlyLucy/twinlight-atelier/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+
+![Twinlight Atelier gameplay](screenshots/2-play.jpg)
 
 > Two paintings. A handful of lies. Find every difference.
 
@@ -16,7 +18,7 @@ grows, mirrors itself, or an impostor appears.
 
 ## How to play
 
-Open `index.html` in any desktop browser (or run the tiny server below).
+Open `game/index.html` in any desktop browser (or run the tiny server below).
 
 - Click **either** painting where they differ — markers appear on both.
 - Later paintings hide more, subtler differences (5 → 9).
@@ -31,11 +33,11 @@ Open `index.html` in any desktop browser (or run the tiny server below).
 ## Run it
 
 ```sh
-node serve.ts        # Node 22.18+ — then open http://localhost:8734
+node serve.ts        # Node 22.18+ — then open http://localhost:8080
 node main.ts         # prints a design dossier + runs the scene self-test
 ```
 
-Or simply double-click `index.html`.
+Or simply double-click `game/index.html`.
 
 ## Design notes
 
